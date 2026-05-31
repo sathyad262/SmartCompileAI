@@ -1,0 +1,21 @@
+{
+    "api": {
+        "health": true,
+        "upload": true,
+        "generate-ir": true,
+        "extract-features": true,
+        "predict": false,
+        "compare-variants": true,
+        "history": true
+    },
+    "db": {
+        "connected": true,
+        "history_count": 51
+    },
+    "ml": {
+        "lr_exists": true,
+        "rf_exists": true,
+        "xgb_exists": true,
+        "scaler_exists": true
+    }
+}

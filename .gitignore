@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+*.db
+backend.log
+
+# Node & Frontend
+node_modules/
+dist/
+build/
+.vite/
+npm-debug.log
+yarn-error.log
+
+# Mac / OS
+.DS_Store
+Thumbs.db
+
+# Project Specific
+uploads/source_code/*
+uploads/generated_ir/*
+uploads/generated_c/*
+!uploads/source_code/.gitkeep
+!uploads/generated_ir/.gitkeep
+!uploads/generated_c/.gitkeep
+
+# IDEs
+.vscode/
+.idea/
